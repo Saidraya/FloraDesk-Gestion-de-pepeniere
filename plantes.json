@@ -9,7 +9,7 @@
       "watering": "Fréquent",
       "quantity": 46,
       "price": 15,
-      "image": "https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80"
+      "image": "https://www.voshuiles.com/img/shtt_resources/230.webp"
     },
     {
       "id": "plt-002",
@@ -42,7 +42,7 @@
       "watering": "Faible",
       "quantity": 53,
       "price": 15.5,
-      "image": "https://images.unsplash.com/photo-1515586000433-45406d8e6662?auto=format&fit=crop&w=600&q=80"
+      "image": "https://i.pinimg.com/736x/31/40/fd/3140fd4b957af95c3eaa8ad88f6d359c.jpg"
     },
     {
       "id": "plt-005",
@@ -185,7 +185,7 @@
       "watering": "Faible",
       "quantity": 44,
       "price": 80,
-      "image": "https://images.unsplash.com/photo-1463320726281-696a485928c7?auto=format&fit=crop&w=600&q=80"
+      "image": "https://www.bienetre-et-sante.fr/uploads/images/articles/la-lavande-vraie-indispensable-67065774a674c.jpg"
     },
     {
       "id": "plt-018",
@@ -196,7 +196,7 @@
       "watering": "Faible",
       "quantity": 54,
       "price": 71,
-      "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
+      "image": "https://www.jardinerie-boncap.fr/wp-content/uploads/2023/11/Bougainvillea-spectabilis_bougainvilee.jpg"
     },
     {
       "id": "plt-019",
@@ -218,7 +218,7 @@
       "watering": "Fréquent",
       "quantity": 37,
       "price": 34,
-      "image": "https://images.unsplash.com/photo-1470058869958-2a77ade41c02?auto=format&fit=crop&w=600&q=80"
+      "image": "https://www.snhf.org/wp-content/uploads/2020/10/Hibiscus-ou-rose-de-Chine-min.jpg"
     }
   ]
 }

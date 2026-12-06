@@ -53,6 +53,7 @@ export const precipitation = document.getElementById("precipitation");
 export const weather_advice = document.getElementById("weather-advice");
 export const search_city = document.getElementById("search-city");
 export const error_msg_not_found = document.getElementById("message");
+// export const test = document.getElementById("test");
 export const regex_quantity = /^\d+$/;
 export const regex_url = /^https?:\/\/\S+$/i;
 export const regex_price = /^\d+(\.\d{1,2})?$/;
